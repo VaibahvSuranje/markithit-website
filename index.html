@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>MarkItHit — Creative Growth Studio for Ambitious Brands</title>
+<meta name="description" content="MarkItHit is a creative growth studio helping D2C, hospitality, wellness and personal brands build authority through strategic content, performance marketing and premium creative production." />
+<meta name="theme-color" content="#0A0A0A" />
+
+<!-- Open Graph -->
+<meta property="og:title" content="MarkItHit — Brands Don't Grow By Accident." />
+<meta property="og:description" content="We help ambitious brands build authority, generate attention, and stay unforgettable through strategic content, creative execution, and performance-driven marketing." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://markithit.online" />
+<meta property="og:image" content="assets/logo/logo-white.png" />
+
+<!-- Favicon -->
+<link rel="icon" type="image/png" href="assets/logo/logo-white.png" />
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+<!-- Tailwind (Play CDN — zero build step, ideal for GitHub Pages) -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          mk: {
+            black: "#0A0A0A",
+            charcoal: "#131315",
+            charcoalSoft: "#18181B",
+            white: "#FFFFFF",
+            yellow: "#F6C13D",
+            muted: "#A3A3A8",
+            "muted-2": "#6F6F76",
+            line: "rgba(255,255,255,0.08)",
+          },
+        },
+        fontFamily: {
+          display: ["Manrope", "sans-serif"],
+          body: ["Inter", "sans-serif"],
+        },
+      },
+    },
+  };
+</script>
+
+<!-- Styles -->
+<link rel="stylesheet" href="css/style.css" />
+
+<!-- If JavaScript is disabled, hide the loader instantly instead of
+     waiting on its CSS timeout, and skip cursor/parallax affordances
+     that need JS anyway. -->
+<noscript>
+  <style>
+    .loader { display: none !important; }
+    .scroll-progress { display: none !important; }
+  </style>
+</noscript>
+</head>
+
+<body class="bg-mk-black text-mk-white font-body antialiased">
+<div class="grain-overlay"></div>
+
+<!-- Scroll progress indicator -->
+<div data-scroll-progress class="scroll-progress"></div>
+
+<!-- =========================================================
+     PREMIUM LOADER
+========================================================= -->
+<div data-loader class="loader" aria-hidden="true">
+  <svg class="loader-mark" viewBox="0 0 200 200" fill="none">
+    <path d="M20 150 L120 150 Q150 150 150 120 L150 50" stroke="currentColor" stroke-width="10" fill="none" stroke-linecap="round" />
+    <path d="M126 76 L150 40 L174 76" stroke="currentColor" stroke-width="10" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+  </svg>
+  <p class="loader-word">MarkItHit</p>
+</div>
+
+<!-- =========================================================
+     NAVIGATION
+========================================================= -->
+<header data-nav class="nav-bar">
+  <div class="max-w-7xl mx-auto flex items-center justify-between px-6 md:px-10 py-4">
+    <a href="#home" class="flex items-center" aria-label="MarkItHit home">
+      <img src="assets/logo/logo-white.png" alt="MarkItHit" class="h-7 md:h-8 w-auto" />
+    </a>
+
+    <nav class="nav-desktop-links items-center gap-9 font-display text-sm font-medium">
+      <a href="#services" class="nav-link">Services</a>
+      <a href="#work" class="nav-link">Work</a>
+      <a href="#why" class="nav-link">Why Us</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="nav-cta-desktop items-center gap-3">
+      <a href="https://wa.me/910000000000" target="_blank" rel="noopener" class="magnetic btn btn-primary">
+        WhatsApp Now
+      </a>
+    </div>
+
+    <button data-menu-toggle aria-label="Open menu" aria-expanded="false" class="nav-toggle-mobile w-10 h-10 items-center justify-center">
+      <svg width="22" height="16" viewBox="0 0 22 16" fill="none">
+        <path d="M0 1H22" stroke="white" stroke-width="1.5" />
+        <path d="M0 8H22" stroke="white" stroke-width="1.5" />
+        <path d="M0 15H22" stroke="white" stroke-width="1.5" />
+      </svg>
+    </button>
+  </div>
+</header>
+
+<!-- Mobile Menu -->
+<div data-mobile-menu class="mobile-menu">
+  <div class="max-w-7xl mx-auto px-6 py-6 flex items-center justify-between">
+    <img src="assets/logo/logo-white.png" alt="MarkItHit" class="h-7 w-auto" />
+    <button data-menu-toggle aria-label="Close menu" class="w-10 h-10 flex items-center justify-center">
+      <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+        <path d="M1 1L19 19" stroke="white" stroke-width="1.5" />
+        <path d="M19 1L1 19" stroke="white" stroke-width="1.5" />
+      </svg>
+    </button>
+  </div>
+  <nav class="flex flex-col gap-2 px-6 mt-6 font-display text-3xl font-semibold">
+    <a href="#services" class="py-4 border-b border-mk-line">Services</a>
+    <a href="#work" class="py-4 border-b border-mk-line">Work</a>
+    <a href="#why" class="py-4 border-b border-mk-line">Why Us</a>
+    <a href="#about" class="py-4 border-b border-mk-line">About</a>
+    <a href="#contact" class="py-4 border-b border-mk-line">Contact</a>
+  </nav>
+  <div class="px-6 mt-8">
+    <a href="https://wa.me/910000000000" target="_blank" rel="noopener" class="btn btn-primary w-full">WhatsApp Now</a>
+  </div>
+</div>
+
+<!-- =========================================================
+     SECTION 1 — HERO
+========================================================= -->
+<section id="home" class="relative min-h-[100svh] flex items-center overflow-hidden pt-32 pb-20">
+  <!-- Optional autoplay showreel: drop a real file in as the <source src>
+       below and it fades in automatically; until then the gradient +
+       mesh-glow beneath it is the background, so nothing ever breaks. -->
+  <video class="absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-1000" autoplay muted loop playsinline id="hero-video">
+    <!-- <source src="assets/video/hero-showreel.mp4" type="video/mp4" /> -->
+  </video>
+  <div class="absolute inset-0" style="background: linear-gradient(180deg, rgba(10,10,10,0.35) 0%, rgba(10,10,10,0.75) 100%);"></div>
+  <div class="mesh-glow"></div>
+
+  <!-- signature arrow watermark (mouse-parallax layer) -->
+  <svg data-hero-parallax="18" class="watermark-arrow hidden md:block" style="top:8%; right:-4%; width:520px; height:520px;" viewBox="0 0 200 200" fill="none">
+    <path class="arrow-path" d="M20 150 L120 150 Q150 150 150 120 L150 50" stroke="currentColor" stroke-width="6" fill="none" />
+    <path d="M130 70 L150 40 L170 70" stroke="currentColor" stroke-width="6" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+  </svg>
+
+  <div class="relative max-w-7xl mx-auto px-6 md:px-10 w-full grid md:grid-cols-12 gap-10 items-center">
+    <div class="md:col-span-7">
+      <p class="eyebrow hero-reveal">Creative Growth Studio</p>
+
+      <h1 class="hero-reveal mt-6 font-display font-extrabold leading-[1.02] tracking-tight text-[13vw] md:text-[4.6vw] lg:text-[4.2vw]">
+        Brands Don't<br />
+        Grow By <span class="shine-yellow">Accident.</span>
+      </h1>
+
+      <p class="hero-reveal mt-8 text-mk-muted text-lg md:text-xl max-w-xl leading-relaxed">
+        We help ambitious brands build authority, generate attention, and stay unforgettable through strategic content, creative execution, and performance-driven marketing.
+      </p>
+
+      <div class="hero-reveal mt-10 flex flex-wrap gap-4">
+        <a href="#work" class="magnetic btn btn-outline">View Our Work</a>
+        <a href="https://wa.me/910000000000" target="_blank" rel="noopener" class="magnetic btn btn-primary">
+          WhatsApp Now
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 12L12 2M12 2H4M12 2V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+
+      <div class="hero-reveal mt-16 flex items-center gap-8 text-mk-muted-2 text-sm font-display">
+        <div><span class="text-mk-white font-bold">100+</span> Projects Delivered</div>
+        <div class="w-px h-4 bg-mk-line"></div>
+        <div><span class="text-mk-white font-bold">7+</span> Industries Served</div>
+      </div>
+    </div>
+
+    <div class="md:col-span-5 relative hero-reveal" data-hero-parallax="10">
+      <div class="relative aspect-[4/5] rounded-3xl overflow-hidden border border-mk-line" style="background: linear-gradient(155deg, #1c1a12 0%, #0d0d0e 55%, #0a0a0a 100%);">
+        <div class="absolute inset-0" style="background: radial-gradient(80% 60% at 30% 20%, rgba(246,193,61,0.22), transparent 60%);"></div>
+        <div class="absolute inset-x-6 bottom-6 top-auto md:inset-6 md:top-1/2 md:-translate-y-1/2">
+          <div class="glass-card p-6">
+            <p class="eyebrow !text-xs">What We Actually Do</p>
+            <p class="font-display font-bold text-2xl mt-3 leading-snug">Everything your brand needs to win online.</p>
+          </div>
+        </div>
+        <svg class="hero-arrow-draw absolute -bottom-4 -right-4 text-mk-yellow opacity-90" width="140" height="140" viewBox="0 0 200 200" fill="none">
+          <path d="M20 150 L120 150 Q150 150 150 120 L150 50" stroke="currentColor" stroke-width="7" fill="none" stroke-linecap="round" />
+          <path d="M128 74 L150 44 L172 74" stroke="currentColor" stroke-width="7" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <a href="#clients" aria-label="Scroll to explore" class="reveal absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-mk-muted-2">
+    <span class="text-[11px] tracking-[0.2em] uppercase font-display">Scroll</span>
+    <svg width="14" height="20" viewBox="0 0 14 20" fill="none" class="animate-bounce">
+      <path d="M7 0V19M7 19L1 13M7 19L13 13" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+  </a>
+</section>
+
+<!-- =========================================================
+     SECTION 2 — CLIENT LOGOS MARQUEE
+========================================================= -->
+<section id="clients" class="border-y border-mk-line py-14">
+  <div class="max-w-7xl mx-auto px-6 md:px-10">
+    <p class="reveal text-center text-mk-muted-2 text-sm tracking-[0.15em] uppercase font-display mb-10">Trusted by Growing Brands</p>
+  </div>
+  <div class="marquee-wrap overflow-hidden">
+    <div class="marquee-track">
+      <!-- duplicated set for seamless loop -->
+      <div class="flex items-center gap-16 pr-16">
+        <span class="marquee-item font-display font-bold text-2xl md:text-3xl whitespace-nowrap">Elition Orchards</span>
+        <span class="marquee-item font-display font-bold text-2xl md:text-3xl whitespace-nowrap">Travel Breed</span>
+        <span class="marquee-item font-display font-bold text-2xl md:text-3xl whitespace-nowrap">Strangers Together</span>
+        <span class="marquee-item font-display font-bold text-2xl md:text-3xl whitespace-nowrap">Habuild</span>
+        <span class="marquee-item font-display font-bold text-2xl md:text-3xl whitespace-nowrap">Mr Mard</span>
+      </div>
+      <div class="flex items-center gap-16 pr-16">
+        <span class="marquee-item font-display font-bold text-2xl md:text-3xl whitespace-nowrap">Elition Orchards</span>
+        <span class="marquee-item font-display font-bold text-2xl md:text-3xl whitespace-nowrap">Travel Breed</span>
+        <span class="marquee-item font-display font-bold text-2xl md:text-3xl whitespace-nowrap">Strangers Together</span>
+        <span class="marquee-item font-display font-bold text-2xl md:text-3xl whitespace-nowrap">Habuild</span>
+        <span class="marquee-item font-display font-bold text-2xl md:text-3xl whitespace-nowrap">Mr Mard</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     SECTION 3 — SERVICES
+========================================================= -->
+<section id="services" class="py-28 md:py-36 relative">
+  <div class="max-w-7xl mx-auto px-6 md:px-10">
+    <div class="max-w-2xl">
+      <p class="eyebrow reveal">Services</p>
+      <h2 class="reveal mt-5 font-display font-extrabold text-4xl md:text-5xl lg:text-6xl leading-[1.05] tracking-tight">
+        Everything your brand needs to win online.
+      </h2>
+    </div>
+
+    <div data-stagger class="grid md:grid-cols-2 lg:grid-cols-3 gap-5 mt-16">
+
+      <!-- Service 1 -->
+      <div data-stagger-item class="reveal glass-card service-card p-8 flex flex-col justify-between min-h-[300px]">
+        <span class="service-index">01</span>
+        <div>
+          <div class="service-icon mb-6">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm4.5 6.2c-.1.2-1.1.7-3.2 1.7-.9.5-1.9.9-2.9 1.4-1 .5-2 .9-2.9 1.4-2.1 1-3.1 1.5-3.2 1.7-.1.2 0 .4.3.5.3.1.6.1.9 0 .3-.1 1.2-.5 3.2-1.4.9-.4 1.9-.9 2.9-1.3 1-.5 2-.9 2.9-1.4 2.1-.9 3.1-1.4 3.2-1.5.1-.2 0-.4-.2-.1z"/></svg>
+          </div>
+          <h3 class="font-display font-bold text-xl tracking-tight">Social Media Management</h3>
+          <p class="text-mk-muted mt-4 text-[15px] leading-relaxed">Consistent content creation, platform management, community building, and brand storytelling designed to keep your business active, memorable, and growing.</p>
+        </div>
+        <div class="flex items-center gap-4 mt-8 text-mk-muted-2">
+          <span class="text-xs uppercase tracking-wide">Instagram · Facebook · LinkedIn · YouTube</span>
+        </div>
+      </div>
+
+      <!-- Service 2 -->
+      <div data-stagger-item class="reveal glass-card service-card p-8 flex flex-col justify-between min-h-[300px]">
+        <span class="service-index">02</span>
+        <div>
+          <div class="service-icon mb-6">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M3 17L9 11L13 15L21 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 7H21V13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="font-display font-bold text-xl tracking-tight">Performance Marketing</h3>
+          <p class="text-mk-muted mt-4 text-[15px] leading-relaxed">Generate qualified leads, inquiries, and sales through data-driven campaigns optimized for measurable business growth.</p>
+        </div>
+        <div class="flex items-center gap-3 mt-8 text-mk-muted-2 text-xs uppercase tracking-wide">
+          <span class="px-3 py-1 rounded-full border border-mk-line">Meta Ads</span>
+          <span class="px-3 py-1 rounded-full border border-mk-line">Google Ads</span>
+        </div>
+      </div>
+
+      <!-- Service 3 -->
+      <div data-stagger-item class="reveal glass-card service-card p-8 flex flex-col justify-between min-h-[300px]">
+        <span class="service-index">03</span>
+        <div>
+          <div class="service-icon mb-6">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M5 4L19 12L5 20V4Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="font-display font-bold text-xl tracking-tight">Custom AI Video Creation</h3>
+          <p class="text-mk-muted mt-4 text-[15px] leading-relaxed">Create premium AI-powered advertisements, product videos, explainers, and brand films without expensive production shoots.</p>
+        </div>
+        <div class="mt-8 text-mk-muted-2 text-xs uppercase tracking-wide">Ads · Product Films · Explainers</div>
+      </div>
+
+      <!-- Service 4 -->
+      <div data-stagger-item class="reveal glass-card service-card p-8 flex flex-col justify-between min-h-[300px]">
+        <span class="service-index">04</span>
+        <div>
+          <div class="service-icon mb-6">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="3" y="6" width="13" height="12" rx="2" stroke="currentColor" stroke-width="2"/><path d="M16 10L21 7V17L16 14" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="font-display font-bold text-xl tracking-tight">Video Editing</h3>
+          <p class="text-mk-muted mt-4 text-[15px] leading-relaxed">Professional editing for reels, YouTube videos, advertisements, podcasts, and promotional campaigns.</p>
+        </div>
+        <div class="mt-8 text-mk-muted-2 text-xs uppercase tracking-wide">Reels · YouTube · Podcasts</div>
+      </div>
+
+      <!-- Service 5 -->
+      <div data-stagger-item class="reveal glass-card service-card p-8 flex flex-col justify-between min-h-[300px]">
+        <span class="service-index">05</span>
+        <div>
+          <div class="service-icon mb-6">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="2"/><rect x="14" y="3" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="2"/><rect x="3" y="14" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="2"/><rect x="14" y="14" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <h3 class="font-display font-bold text-xl tracking-tight">Graphic Designing</h3>
+          <p class="text-mk-muted mt-4 text-[15px] leading-relaxed">Premium creatives, carousels, advertisements, thumbnails, brochures, and brand assets designed to elevate your business.</p>
+        </div>
+        <div class="mt-8 text-mk-muted-2 text-xs uppercase tracking-wide">Carousels · Brochures · Brand Assets</div>
+      </div>
+
+      <!-- CTA card -->
+      <div data-stagger-item class="reveal glass-card service-card p-8 flex flex-col justify-between min-h-[300px]" style="background: linear-gradient(160deg, rgba(246,193,61,0.14), rgba(246,193,61,0.02));">
+        <div>
+          <h3 class="font-display font-bold text-xl tracking-tight">Not sure where to start?</h3>
+          <p class="text-mk-muted mt-4 text-[15px] leading-relaxed">Book a free brand audit and we'll tell you exactly what's holding your growth back.</p>
+        </div>
+        <a href="#contact" class="magnetic btn btn-primary mt-8 self-start">Book Free Audit</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="arrow-divider">
+  <svg viewBox="0 0 40 40" fill="none"><path class="arrow-path" d="M4 30 L24 30 Q30 30 30 24 L30 10" stroke="currentColor" stroke-width="3" fill="none"/><path d="M23 15 L30 8 L37 15" stroke="currentColor" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/></svg>
+</div>
+
+<!-- =========================================================
+     SECTION 4 — FEATURED WORK
+========================================================= -->
+<section id="work" class="py-16 md:py-24">
+  <div class="max-w-7xl mx-auto px-6 md:px-10">
+    <div class="flex items-end justify-between flex-wrap gap-6">
+      <div class="max-w-xl">
+        <p class="eyebrow reveal">Selected Work</p>
+        <h2 class="reveal mt-5 font-display font-extrabold text-4xl md:text-5xl lg:text-6xl leading-[1.05] tracking-tight">Proof, not promises.</h2>
+      </div>
+      <p class="reveal text-mk-muted max-w-sm text-[15px]">A look at how strategy, design, and production come together across our client work.</p>
+    </div>
+
+    <div data-stagger class="grid md:grid-cols-2 gap-6 mt-16">
+
+      <!-- Project: Elition Orchards -->
+      <button data-lightbox-trigger data-title="Elition Orchards" data-tags="Brand Identity, Website, 3D Product Videos" data-desc="A complete brand identity and marketplace build for a premium D2C food brand, paired with 3D product renders and packaging design that give the range shelf-stopping presence online." data-gradient="linear-gradient(160deg,#2a2210,#0d0d0e 60%)" class="reveal work-card text-left md:col-span-2 group">
+        <div class="work-media aspect-[16/9] relative" style="background:linear-gradient(160deg,#2a2210,#0d0d0e 60%);">
+          <div class="media-fill absolute inset-0" style="background: radial-gradient(60% 60% at 70% 30%, rgba(246,193,61,0.28), transparent 65%);"></div>
+          <!-- Add a real src below to enable the hover preview; falls back to the gradient above until then -->
+          <video muted loop playsinline preload="none"><!-- <source src="assets/video/elition-orchards.mp4" type="video/mp4" /> --></video>
+          <div class="work-overlay-gradient"></div>
+          <span class="work-index absolute top-6 left-6">01</span>
+          <div class="absolute left-6 bottom-6 flex gap-2">
+            <span class="work-tag">Brand Identity</span>
+            <span class="work-tag">Marketplace Setup</span>
+            <span class="work-tag">3D Product Videos</span>
+          </div>
+        </div>
+        <div class="p-6 flex items-center justify-between">
+          <div>
+            <p class="text-mk-muted-2 text-xs uppercase tracking-wide mb-1">D2C Food &amp; Beverage</p>
+            <span class="work-title-mask"><h3 class="work-title-inner font-display font-bold text-2xl">Elition Orchards</h3></span>
+          </div>
+          <span class="text-mk-yellow text-sm font-display font-semibold flex items-center gap-2">View Case <span class="work-cta-arrow"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M1 11L11 1M11 1H3M11 1V9" stroke="currentColor" stroke-width="1.4"/></svg></span></span>
+        </div>
+      </button>
+
+      <!-- Project: Travel Breed -->
+      <button data-lightbox-trigger data-title="Travel Breed" data-tags="Content Strategy, Community Growth" data-desc="Ongoing reel production and content strategy that grew Travel Breed's community past 90,000 followers through consistent, high-scroll-stopping travel storytelling." data-gradient="linear-gradient(160deg,#12201f,#0d0d0e 60%)" class="reveal work-card text-left group">
+        <div class="work-media aspect-[4/5] relative" style="background:linear-gradient(160deg,#12201f,#0d0d0e 60%);">
+          <div class="media-fill absolute inset-0" style="background: radial-gradient(60% 60% at 30% 20%, rgba(246,193,61,0.2), transparent 65%);"></div>
+          <video muted loop playsinline preload="none"><!-- <source src="assets/video/travel-breed.mp4" type="video/mp4" /> --></video>
+          <div class="work-overlay-gradient"></div>
+          <span class="work-index absolute top-6 left-6">02</span>
+          <div class="absolute left-6 bottom-6"><span class="work-tag">90K+ Community</span></div>
+        </div>
+        <div class="p-6 flex items-center justify-between">
+          <div>
+            <p class="text-mk-muted-2 text-xs uppercase tracking-wide mb-1">Travel &amp; Hospitality</p>
+            <span class="work-title-mask"><h3 class="work-title-inner font-display font-bold text-xl">Travel Breed</h3></span>
+          </div>
+          <span class="work-cta-arrow text-mk-yellow text-sm">→</span>
+        </div>
+      </button>
+
+      <!-- Project: Strangers Together -->
+      <button data-lightbox-trigger data-title="Strangers Together" data-tags="Instagram Strategy, Community Growth" data-desc="Feed and reel direction, plus community management, that scaled Strangers Together to a 250,000+ engaged audience." data-gradient="linear-gradient(160deg,#201013,#0d0d0e 60%)" class="reveal work-card text-left group">
+        <div class="work-media aspect-[4/5] relative" style="background:linear-gradient(160deg,#201013,#0d0d0e 60%);">
+          <div class="media-fill absolute inset-0" style="background: radial-gradient(60% 60% at 70% 25%, rgba(246,193,61,0.2), transparent 65%);"></div>
+          <video muted loop playsinline preload="none"><!-- <source src="assets/video/strangers-together.mp4" type="video/mp4" /> --></video>
+          <div class="work-overlay-gradient"></div>
+          <span class="work-index absolute top-6 left-6">03</span>
+          <div class="absolute left-6 bottom-6"><span class="work-tag">250K+ Community</span></div>
+        </div>
+        <div class="p-6 flex items-center justify-between">
+          <div>
+            <p class="text-mk-muted-2 text-xs uppercase tracking-wide mb-1">Community &amp; Lifestyle</p>
+            <span class="work-title-mask"><h3 class="work-title-inner font-display font-bold text-xl">Strangers Together</h3></span>
+          </div>
+          <span class="work-cta-arrow text-mk-yellow text-sm">→</span>
+        </div>
+      </button>
+
+      <!-- Project: Ayurveda Brand -->
+      <button data-lightbox-trigger data-title="Ayurveda Wellness Brand" data-tags="3D Animation, Social Media, Product Visualization" data-desc="Product visualization and 3D animation built to bring a modern, credible visual language to a traditional Ayurveda product line — paired with a social calendar that carries that same premium tone." data-gradient="linear-gradient(160deg,#132015,#0d0d0e 60%)" class="reveal work-card text-left md:col-span-2 group">
+        <div class="work-media aspect-[21/9] relative" style="background:linear-gradient(160deg,#132015,#0d0d0e 60%);">
+          <div class="media-fill absolute inset-0" style="background: radial-gradient(60% 70% at 40% 30%, rgba(246,193,61,0.22), transparent 65%);"></div>
+          <video muted loop playsinline preload="none"><!-- <source src="assets/video/ayurveda-brand.mp4" type="video/mp4" /> --></video>
+          <div class="work-overlay-gradient"></div>
+          <span class="work-index absolute top-6 left-6">04</span>
+          <div class="absolute left-6 bottom-6 flex gap-2">
+            <span class="work-tag">3D Animation</span>
+            <span class="work-tag">Social Media</span>
+            <span class="work-tag">Product Visualization</span>
+          </div>
+        </div>
+        <div class="p-6 flex items-center justify-between">
+          <div>
+            <p class="text-mk-muted-2 text-xs uppercase tracking-wide mb-1">Ayurveda &amp; Wellness</p>
+            <span class="work-title-mask"><h3 class="work-title-inner font-display font-bold text-2xl">Ayurveda Wellness Brand</h3></span>
+          </div>
+          <span class="text-mk-yellow text-sm font-display font-semibold flex items-center gap-2">View Case <span class="work-cta-arrow"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M1 11L11 1M11 1H3M11 1V9" stroke="currentColor" stroke-width="1.4"/></svg></span></span>
+        </div>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div data-lightbox class="lightbox" role="dialog" aria-modal="true">
+  <div class="lightbox-panel relative w-[92%] max-w-3xl glass-card overflow-hidden">
+    <button data-lightbox-close aria-label="Close" class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-black/50 flex items-center justify-center">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M1 1L15 15M15 1L1 15" stroke="white" stroke-width="1.5"/></svg>
+    </button>
+    <div data-lightbox-media class="aspect-video w-full"></div>
+    <div class="p-8">
+      <h3 data-lightbox-title class="font-display font-bold text-2xl md:text-3xl"></h3>
+      <div data-lightbox-tags class="flex flex-wrap gap-2 mt-4"></div>
+      <p data-lightbox-desc class="text-mk-muted mt-4 leading-relaxed"></p>
+    </div>
+  </div>
+</div>
+
+<!-- =========================================================
+     SECTION 5 — WHY MARKITHIT
+========================================================= -->
+<section id="why" class="py-28 md:py-36 bg-mk-charcoal/40 border-y border-mk-line">
+  <div class="max-w-7xl mx-auto px-6 md:px-10">
+    <div class="max-w-2xl mx-auto text-center">
+      <p class="eyebrow reveal justify-center">Why MarkItHit</p>
+      <h2 class="reveal mt-5 font-display font-extrabold text-4xl md:text-5xl leading-[1.05] tracking-tight">Not another agency posting for the sake of posting.</h2>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-8 mt-16">
+      <div class="reveal glass-card p-9 opacity-90">
+        <p class="text-mk-muted-2 font-display font-semibold text-sm uppercase tracking-wide mb-4">Typical Agency</p>
+        <ul class="compare-list is-negative">
+          <li><span>✕</span> Random posting, no calendar logic</li>
+          <li><span>✕</span> Recycled templates for every client</li>
+          <li><span>✕</span> No real brand or platform strategy</li>
+          <li><span>✕</span> Generic, forgettable content</li>
+        </ul>
+      </div>
+      <div class="reveal glass-card p-9" style="border-color: var(--mk-yellow-line);">
+        <p class="text-mk-yellow font-display font-semibold text-sm uppercase tracking-wide mb-4">MarkItHit</p>
+        <ul class="compare-list is-positive">
+          <li><span class="text-mk-yellow">✓</span> Brand-first thinking on every deliverable</li>
+          <li><span class="text-mk-yellow">✓</span> Dedicated creative direction</li>
+          <li><span class="text-mk-yellow">✓</span> Platform-specific strategy</li>
+          <li><span class="text-mk-yellow">✓</span> Premium production, performance focus</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     SECTION 6 — RESULTS
+========================================================= -->
+<section class="py-24 md:py-32">
+  <div class="max-w-7xl mx-auto px-6 md:px-10">
+    <div data-stagger class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+      <div data-stagger-item class="reveal">
+        <p class="font-display font-extrabold text-4xl md:text-5xl"><span class="counter-num" data-counter="100" data-suffix="+">0</span></p>
+        <p class="text-mk-muted-2 text-sm mt-2 uppercase tracking-wide">Projects Delivered</p>
+      </div>
+      <div data-stagger-item class="reveal">
+        <p class="font-display font-extrabold text-4xl md:text-5xl"><span class="counter-num" data-counter="90" data-suffix="K+">0</span></p>
+        <p class="text-mk-muted-2 text-sm mt-2 uppercase tracking-wide">Community Audience</p>
+      </div>
+      <div data-stagger-item class="reveal">
+        <p class="font-display font-extrabold text-4xl md:text-5xl"><span class="counter-num" data-counter="250" data-suffix="K+">0</span></p>
+        <p class="text-mk-muted-2 text-sm mt-2 uppercase tracking-wide">Audience Reach</p>
+      </div>
+      <div data-stagger-item class="reveal">
+        <p class="font-display font-extrabold text-4xl md:text-5xl"><span class="counter-num" data-counter="7" data-suffix="+">0</span></p>
+        <p class="text-mk-muted-2 text-sm mt-2 uppercase tracking-wide">Industries Served</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     SECTION 7 — TESTIMONIALS
+========================================================= -->
+<section class="py-24 md:py-32 bg-mk-charcoal/40 border-y border-mk-line overflow-hidden">
+  <div class="max-w-4xl mx-auto px-6 md:px-10 text-center">
+    <p class="eyebrow reveal justify-center">What Our Clients Say</p>
+    <h2 class="reveal mt-5 font-display font-extrabold text-4xl md:text-5xl leading-[1.05] tracking-tight">Hear From Clients</h2>
+
+    <div class="reveal relative mt-16 overflow-hidden" data-testi-wrap>
+      <div data-testi-track class="testi-track">
+
+        <div class="testi-slide px-2">
+          <div class="glass-card p-10 md:p-14">
+            <div class="testi-stars justify-center mb-5">
+              <svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.6 5.9 6.4.6-4.8 4.3 1.4 6.2L10 15l-5.6 3 1.4-6.2L1 6.5l6.4-.6L10 1z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.6 5.9 6.4.6-4.8 4.3 1.4 6.2L10 15l-5.6 3 1.4-6.2L1 6.5l6.4-.6L10 1z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.6 5.9 6.4.6-4.8 4.3 1.4 6.2L10 15l-5.6 3 1.4-6.2L1 6.5l6.4-.6L10 1z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.6 5.9 6.4.6-4.8 4.3 1.4 6.2L10 15l-5.6 3 1.4-6.2L1 6.5l6.4-.6L10 1z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.6 5.9 6.4.6-4.8 4.3 1.4 6.2L10 15l-5.6 3 1.4-6.2L1 6.5l6.4-.6L10 1z"/></svg>
+            </div>
+            <p class="font-display text-xl md:text-2xl leading-snug">Working with MarkItHit changed how our brand shows up online. The strategy behind every post finally matched the quality of our product.</p>
+            <div class="flex items-center justify-center gap-4 mt-8">
+              <div class="testi-avatar">NF</div>
+              <div class="text-left">
+                <p class="font-display font-semibold text-sm">Founder</p>
+                <p class="text-mk-muted-2 text-sm">Northfield Foods · D2C Food &amp; Beverage</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-slide px-2">
+          <div class="glass-card p-10 md:p-14">
+            <div class="testi-stars justify-center mb-5">
+              <svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.6 5.9 6.4.6-4.8 4.3 1.4 6.2L10 15l-5.6 3 1.4-6.2L1 6.5l6.4-.6L10 1z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.6 5.9 6.4.6-4.8 4.3 1.4 6.2L10 15l-5.6 3 1.4-6.2L1 6.5l6.4-.6L10 1z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.6 5.9 6.4.6-4.8 4.3 1.4 6.2L10 15l-5.6 3 1.4-6.2L1 6.5l6.4-.6L10 1z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.6 5.9 6.4.6-4.8 4.3 1.4 6.2L10 15l-5.6 3 1.4-6.2L1 6.5l6.4-.6L10 1z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.6 5.9 6.4.6-4.8 4.3 1.4 6.2L10 15l-5.6 3 1.4-6.2L1 6.5l6.4-.6L10 1z"/></svg>
+            </div>
+            <p class="font-display text-xl md:text-2xl leading-snug">Our community grew faster in six months with MarkItHit than in two years of doing it ourselves. The reels actually look premium now.</p>
+            <div class="flex items-center justify-center gap-4 mt-8">
+              <div class="testi-avatar">BT</div>
+              <div class="text-left">
+                <p class="font-display font-semibold text-sm">Marketing Lead</p>
+                <p class="text-mk-muted-2 text-sm">Bluewave Travels · Travel &amp; Hospitality</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-slide px-2">
+          <div class="glass-card p-10 md:p-14">
+            <div class="testi-stars justify-center mb-5">
+              <svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.6 5.9 6.4.6-4.8 4.3 1.4 6.2L10 15l-5.6 3 1.4-6.2L1 6.5l6.4-.6L10 1z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.6 5.9 6.4.6-4.8 4.3 1.4 6.2L10 15l-5.6 3 1.4-6.2L1 6.5l6.4-.6L10 1z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.6 5.9 6.4.6-4.8 4.3 1.4 6.2L10 15l-5.6 3 1.4-6.2L1 6.5l6.4-.6L10 1z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.6 5.9 6.4.6-4.8 4.3 1.4 6.2L10 15l-5.6 3 1.4-6.2L1 6.5l6.4-.6L10 1z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.6 5.9 6.4.6-4.8 4.3 1.4 6.2L10 15l-5.6 3 1.4-6.2L1 6.5l6.4-.6L10 1z"/></svg>
+            </div>
+            <p class="font-display text-xl md:text-2xl leading-snug">They understood our audience better than we did. Every carousel and reel felt intentional, not just content for the sake of content.</p>
+            <div class="flex items-center justify-center gap-4 mt-8">
+              <div class="testi-avatar">AW</div>
+              <div class="text-left">
+                <p class="font-display font-semibold text-sm">Co-Founder</p>
+                <p class="text-mk-muted-2 text-sm">Amara Wellness · Ayurveda &amp; Wellness</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-slide px-2">
+          <div class="glass-card p-10 md:p-14">
+            <div class="testi-stars justify-center mb-5">
+              <svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.6 5.9 6.4.6-4.8 4.3 1.4 6.2L10 15l-5.6 3 1.4-6.2L1 6.5l6.4-.6L10 1z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.6 5.9 6.4.6-4.8 4.3 1.4 6.2L10 15l-5.6 3 1.4-6.2L1 6.5l6.4-.6L10 1z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.6 5.9 6.4.6-4.8 4.3 1.4 6.2L10 15l-5.6 3 1.4-6.2L1 6.5l6.4-.6L10 1z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.6 5.9 6.4.6-4.8 4.3 1.4 6.2L10 15l-5.6 3 1.4-6.2L1 6.5l6.4-.6L10 1z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor" opacity="0.35"><path d="M10 1l2.6 5.9 6.4.6-4.8 4.3 1.4 6.2L10 15l-5.6 3 1.4-6.2L1 6.5l6.4-.6L10 1z"/></svg>
+            </div>
+            <p class="font-display text-xl md:text-2xl leading-snug">Performance marketing finally made sense. We could see exactly which campaigns brought in real inquiries, not just impressions.</p>
+            <div class="flex items-center justify-center gap-4 mt-8">
+              <div class="testi-avatar">MR</div>
+              <div class="text-left">
+                <p class="font-display font-semibold text-sm">Director</p>
+                <p class="text-mk-muted-2 text-sm">Meridian Realty · Real Estate</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-slide px-2">
+          <div class="glass-card p-10 md:p-14">
+            <div class="testi-stars justify-center mb-5">
+              <svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.6 5.9 6.4.6-4.8 4.3 1.4 6.2L10 15l-5.6 3 1.4-6.2L1 6.5l6.4-.6L10 1z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.6 5.9 6.4.6-4.8 4.3 1.4 6.2L10 15l-5.6 3 1.4-6.2L1 6.5l6.4-.6L10 1z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.6 5.9 6.4.6-4.8 4.3 1.4 6.2L10 15l-5.6 3 1.4-6.2L1 6.5l6.4-.6L10 1z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.6 5.9 6.4.6-4.8 4.3 1.4 6.2L10 15l-5.6 3 1.4-6.2L1 6.5l6.4-.6L10 1z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.6 5.9 6.4.6-4.8 4.3 1.4 6.2L10 15l-5.6 3 1.4-6.2L1 6.5l6.4-.6L10 1z"/></svg>
+            </div>
+            <p class="font-display text-xl md:text-2xl leading-snug">MarkItHit gave our personal brand a visual identity people actually remember. Bookings from social media have never been higher.</p>
+            <div class="flex items-center justify-center gap-4 mt-8">
+              <div class="testi-avatar">CC</div>
+              <div class="text-left">
+                <p class="font-display font-semibold text-sm">Independent Coach</p>
+                <p class="text-mk-muted-2 text-sm">Clarity Coaching · Personal Brand</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="flex items-center justify-center gap-6 mt-10">
+        <button data-testi-prev aria-label="Previous testimonial" class="w-11 h-11 rounded-full border border-mk-line flex items-center justify-center hover:border-mk-yellow hover:text-mk-yellow transition-colors">
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M9 1L2 7L9 13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div data-testi-dots class="flex items-center gap-2"></div>
+        <button data-testi-next aria-label="Next testimonial" class="w-11 h-11 rounded-full border border-mk-line flex items-center justify-center hover:border-mk-yellow hover:text-mk-yellow transition-colors">
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M5 1L12 7L5 13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     SECTION 8 — ABOUT
+========================================================= -->
+<section id="about" class="py-28 md:py-36">
+  <div class="max-w-7xl mx-auto px-6 md:px-10 grid md:grid-cols-12 gap-10 items-center">
+    <div class="md:col-span-7">
+      <p class="eyebrow reveal">About MarkItHit</p>
+      <h2 class="mt-5 font-display font-extrabold text-4xl md:text-5xl leading-[1.08] tracking-tight overflow-hidden">
+        <span data-headline class="inline-block">Built for brands that want more than just posts.</span>
+      </h2>
+      <p class="reveal mt-8 text-mk-muted text-lg leading-relaxed max-w-xl">
+        MarkItHit is a creative growth studio helping brands look premium, communicate better, and grow faster.
+      </p>
+      <p class="reveal mt-5 text-mk-muted text-lg leading-relaxed max-w-xl">
+        We combine branding, social media, performance marketing, AI-powered production, and creative strategy to create brands people remember.
+      </p>
+    </div>
+    <div class="md:col-span-5 reveal">
+      <div class="glass-card p-10 relative overflow-hidden">
+        <svg class="watermark-arrow" style="bottom:-20px; right:-20px; width:220px; height:220px;" viewBox="0 0 200 200" fill="none">
+          <path class="arrow-path" d="M20 150 L120 150 Q150 150 150 120 L150 50" stroke="currentColor" stroke-width="6" fill="none" />
+          <path d="M130 70 L150 40 L170 70" stroke="currentColor" stroke-width="6" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+        </svg>
+        <ul class="space-y-5 relative">
+          <li class="flex items-center gap-4"><span class="text-mk-yellow font-display font-bold">01</span><span>Brand strategy & positioning</span></li>
+          <li class="flex items-center gap-4"><span class="text-mk-yellow font-display font-bold">02</span><span>Content & creative production</span></li>
+          <li class="flex items-center gap-4"><span class="text-mk-yellow font-display font-bold">03</span><span>Performance-driven distribution</span></li>
+          <li class="flex items-center gap-4"><span class="text-mk-yellow font-display font-bold">04</span><span>Ongoing growth & reporting</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     SECTION 9 — BOOK A FREE BRAND AUDIT
+========================================================= -->
+<section id="contact" class="py-24 md:py-32">
+  <div class="max-w-6xl mx-auto px-6 md:px-10">
+    <div class="reveal relative rounded-[2rem] border border-mk-yellow-line overflow-hidden p-10 md:p-20 text-center" style="background: radial-gradient(80% 100% at 50% 0%, rgba(246,193,61,0.14), transparent 65%), var(--mk-charcoal);">
+      <p class="eyebrow justify-center">Book A Free Brand Audit</p>
+      <h2 class="mt-6 font-display font-extrabold text-4xl md:text-6xl leading-[1.05] tracking-tight max-w-3xl mx-auto">
+        Let's find what's holding your brand back.
+      </h2>
+      <p class="mt-6 text-mk-muted text-lg max-w-2xl mx-auto leading-relaxed">
+        Book a free 30-minute brand audit. We'll review your branding, social media, content strategy, and online presence. You'll leave with actionable ideas you can implement immediately.
+      </p>
+      <div class="mt-10 flex flex-wrap items-center justify-center gap-4">
+        <a href="https://calendar.google.com/calendar/appointments" target="_blank" rel="noopener" class="magnetic pulse-btn btn btn-primary">
+          Book Free Strategy Call
+        </a>
+        <a href="https://wa.me/910000000000" target="_blank" rel="noopener" class="magnetic btn btn-outline">
+          WhatsApp Now
+        </a>
+      </div>
+      <p class="mt-6 text-mk-muted-2 text-xs uppercase tracking-wide">Limited audit slots available this month</p>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     SECTION 10 — FOOTER
+========================================================= -->
+<footer class="relative border-t border-mk-line pt-20 pb-10 overflow-hidden">
+  <svg class="watermark-arrow" style="top:-40px; left:50%; transform:translateX(-50%); width:60vw; max-width:700px; height:auto;" viewBox="0 0 200 200" fill="none">
+    <path class="arrow-path" d="M20 150 L120 150 Q150 150 150 120 L150 50" stroke="currentColor" stroke-width="4" fill="none" />
+    <path d="M130 70 L150 40 L170 70" stroke="currentColor" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+  </svg>
+
+  <div class="relative max-w-7xl mx-auto px-6 md:px-10">
+    <div class="grid md:grid-cols-12 gap-12">
+      <div class="md:col-span-5">
+        <img src="assets/logo/logo-white.png" alt="MarkItHit" class="h-9 w-auto mb-6" />
+        <p class="text-mk-muted max-w-xs leading-relaxed">A creative growth studio helping ambitious brands build authority and stay unforgettable.</p>
+      </div>
+
+      <div class="md:col-span-3">
+        <p class="font-display font-semibold text-sm uppercase tracking-wide text-mk-muted-2 mb-5">Quick Links</p>
+        <ul class="space-y-3 text-mk-muted font-display text-sm">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#work" class="nav-link">Portfolio</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="md:col-span-4">
+        <p class="font-display font-semibold text-sm uppercase tracking-wide text-mk-muted-2 mb-5">Get In Touch</p>
+        <ul class="space-y-3 text-mk-muted">
+          <li><a href="mailto:hello@markithit.online" class="hover:text-mk-yellow transition-colors">hello@markithit.online</a></li>
+          <li><a href="tel:+910000000000" class="hover:text-mk-yellow transition-colors">+91 00000 00000</a></li>
+        </ul>
+        <div class="flex items-center gap-4 mt-6">
+          <a href="#" aria-label="Instagram" class="w-9 h-9 rounded-full border border-mk-line flex items-center justify-center hover:border-mk-yellow hover:text-mk-yellow hover:-translate-y-1 transition-all"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 2 .3 2.4.5.6.2 1 .5 1.5 1 .4.4.7.8 1 1.5.2.5.4 1.2.5 2.4.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 2-.5 2.4-.2.6-.5 1-1 1.5-.4.4-.8.7-1.5 1-.5.2-1.2.4-2.4.5-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-2-.3-2.4-.5-.6-.2-1-.5-1.5-1-.4-.4-.7-.8-1-1.5-.2-.5-.4-1.2-.5-2.4C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-2 .5-2.4.2-.6.5-1 1-1.5.4-.4.8-.7 1.5-1 .5-.2 1.2-.4 2.4-.5C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.7.1-1 .1-1.6.2-2 .4-.5.2-.8.4-1.2.7-.4.4-.6.7-.7 1.2-.2.4-.3 1-.4 2-.1 1.2-.1 1.6-.1 4.7s0 3.5.1 4.7c.1 1 .2 1.6.4 2 .1.5.4.8.7 1.2.4.4.7.6 1.2.7.4.2 1 .3 2 .4 1.2.1 1.6.1 4.7.1s3.5 0 4.7-.1c1-.1 1.6-.2 2-.4.5-.1.8-.4 1.2-.7.4-.4.6-.7.7-1.2.2-.4.3-1 .4-2 .1-1.2.1-1.6.1-4.7s0-3.5-.1-4.7c-.1-1-.2-1.6-.4-2-.1-.5-.4-.8-.7-1.2-.4-.4-.7-.6-1.2-.7-.4-.2-1-.3-2-.4-1.2-.1-1.6-.1-4.7-.1zM12 7a5 5 0 110 10 5 5 0 010-10zm0 1.8a3.2 3.2 0 100 6.4 3.2 3.2 0 000-6.4zm5.2-2a1.2 1.2 0 110 2.4 1.2 1.2 0 010-2.4z"/></svg></a>
+          <a href="#" aria-label="LinkedIn" class="w-9 h-9 rounded-full border border-mk-line flex items-center justify-center hover:border-mk-yellow hover:text-mk-yellow hover:-translate-y-1 transition-all"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5 2.5 2.5 0 01.02-5zM.5 8.75h4.96V23H.5V8.75zm7.65 0h4.75v1.95h.07c.66-1.25 2.28-2.57 4.7-2.57 5.02 0 5.95 3.3 5.95 7.6V23h-4.96v-6.35c0-1.51-.03-3.46-2.11-3.46-2.11 0-2.43 1.65-2.43 3.35V23H8.15V8.75z"/></svg></a>
+          <a href="#" aria-label="Facebook" class="w-9 h-9 rounded-full border border-mk-line flex items-center justify-center hover:border-mk-yellow hover:text-mk-yellow hover:-translate-y-1 transition-all"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 22v-8.4h2.8l.4-3.3h-3.2V8.1c0-.95.26-1.6 1.63-1.6H17V3.5c-.3-.04-1.3-.13-2.5-.13-2.47 0-4.16 1.5-4.16 4.27v2.38H7.5v3.3h2.84V22h3.16z"/></svg></a>
+          <a href="#" aria-label="YouTube" class="w-9 h-9 rounded-full border border-mk-line flex items-center justify-center hover:border-mk-yellow hover:text-mk-yellow hover:-translate-y-1 transition-all"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M23 12s0-3.5-.45-5.2a2.9 2.9 0 00-2.05-2C18.75 4.3 12 4.3 12 4.3s-6.75 0-8.5.5a2.9 2.9 0 00-2.05 2C1 8.5 1 12 1 12s0 3.5.45 5.2a2.9 2.9 0 002.05 2c1.75.5 8.5.5 8.5.5s6.75 0 8.5-.5a2.9 2.9 0 002.05-2C23 15.5 23 12 23 12zM9.7 15.4V8.6l6 3.4-6 3.4z"/></svg></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-16 pt-8 border-t border-mk-line flex flex-col md:flex-row items-center justify-between gap-4 text-mk-muted-2 text-sm">
+      <p>© <span data-year></span> MarkItHit. All rights reserved.</p>
+      <p>Made with ❤️ by MarkItHit</p>
+    </div>
+  </div>
+</footer>
+
+<!-- =========================================================
+     LIBRARIES + SCRIPT
+========================================================= -->
+<script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
